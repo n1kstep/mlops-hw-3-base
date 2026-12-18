@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NimbusDesk · Поддержка</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#182340;font:16px/1.5 system-ui}
+main{width:min(1020px,96%);margin:5vh auto}header,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:24px}b{color:#2357be}h1{font-size:23px;margin:0}h2{font-size:17px}
+section,aside{background:white;border:1px solid #dfe4ef;border-radius:20px;padding:22px;min-width:0}
+.grid{display:grid;grid-template-columns: minmax(0,1fr) 290px;gap:16px}
+input,textarea,button{font:inherit;padding:10px;border:1px solid #d1d9e8;border-radius:10px;max-width:100%}
+input,textarea{width:100%;margin:5px 0 12px}button{background:#e8eefb;color:#1f407c;cursor:pointer}
+.primary{background:#2357be;color:white;border-color:#2357be}button:disabled{opacity:.55}
+#log{height:44vh;overflow:auto}article{padding:10px 14px;white-space:pre-wrap;overflow-wrap:any;border-radius:12px;margin:8px 0;background:#f4f6fb}
+.mine{margin-left:14%;background:#dfecff}small,#status{color:#596987;font-size:14px}
+#draft{white-space:pre-wrap;overflow-wrap:any}#status{padding:10px 0}label{font-size:14px}
+@media(max-width:740px){.grid{grid-template-columns:1fr}main{margin:16px auto}#log{height:32vh}}
+</style>
+<main><header><h1><b>☁ NimbusDesk</b> / Поддержка</h1><small>Учебная среда · не вводите личные данные</small></header>
+<div class="grid"><section><div id="log" aria-live="polite"></div><div id="status">Введите токен пользователя в настройках.</div>
+<div id="draft"></div><button hidden id="confirm">Подтвердить создание обращения</button>
+<form id="chat"><textarea required id="text" maxlength="2000" rows="3" placeholder="Например, какой лимит загрузки на Team?"></textarea>
+<div class="row"><button id="submit" class="primary">Отправить</button><button type="button" disabled id="stop">Остановить</button></div></form></section>
+<aside><label>Токен пользователя<input type="password" id="token" autocomplete="off"></label>
+<label>Диалог<input id="sid" value="s1"></label><div class="row"><button id="resume">Открыть</button><button id="new">Новый</button></div>
+<h2>Личная память</h2><label>Имя факта<input id="key" value="client_os"></label><label>Значение<input id="value" placeholder="Linux"></label>
+<div class="row"><button id="save">Запомнить</button><button id="edit">Изменить</button><button id="forget">Забыть</button></div><p id="note"></p></aside></div></main>
+<script>
+fetch('/health').then(r=>r.json()).then(h=>{if(h.llm==='no_key')$('status').textContent='Для генерации настройте OPENROUTER_API_KEY в .env и выполните make switch.'})
+const $=id=>document.getElementById(id),uid=()=>crypto.randomUUID()
+let abort,proposal,confirmKey
+function clear(){ abort?.abort();$('log').replaceChildren();$('draft').textContent='';$('confirm').hidden=true;proposal=null }
+function line(t,mine=false){let a=document.createElement('article');a.textContent=t;if(mine)a.className='mine';$('log').append(a);a.scrollIntoView({block:'nearest'});return a}
+async function api(path,method='GET',body,signal){
+ let r=await fetch(path,{method,signal,headers:{Authorization:'Bearer '+$('token').value,'Content-Type':'application/json'},body:JSON.stringify(body)})
+ if(!r.ok)throw Error('HTTP '+r.status+' '+JSON.stringify((await r.json()).detail));return r
+}
+$('token').oninput=()=>{abort?.abort();clear();$('note').textContent=''}
+$('sid').oninput=()=>{abort?.abort();clear()}
+$('new').onclick=()=>{clear();$('sid').value=uid()}
+$('resume').onclick=async()=>{try{clear();for(let x of await(await api('/history/'+encodeURIComponent($('sid').value))).json()){line(x.question,true);line(x.answer)}}catch(e){$('status').textContent=e.message}}
+$('stop').onclick=()=>abort.abort()
+$('chat').onsubmit=async e=>{
+ e.preventDefault();let text=$('text').value;line(text,true);$('text').value='';let reply=line('');abort=new AbortController()
+ $('submit').disabled=true;$('stop').disabled=false;$('status').textContent='Ожидаю ответ…'
+ try{
+ let r=await api('/chat','POST',{session:$('sid').value,text,idempotency_key:uid()},abort.signal)
+ let buffer=''
+ for await(let s of r.body.pipeThrough(new TextDecoderStream())){
+ buffer+=s;let frames=buffer.split('\n\n');buffer=frames.pop()
+ for(let f of frames){
+ let [name,data]=f.split('\n');let d=JSON.parse(data.slice(6))
+ switch(name.slice(7)){
+ case 'text':reply.textContent+=d;reply.scrollIntoView({block:'nearest'});break
+ case 'tool':$('status').textContent=d;break
+ case 'proposal':proposal=d.proposal_id;confirmKey=uid();$('draft').textContent=JSON.stringify(d.draft,null,2);$('confirm').hidden=false;break
+ case 'done':$('status').textContent=d.status==='completed'?'Ответ завершён':d.status+' · '+d.reason;break
+ }
+ }
+ }
+ }catch(e){$('status').textContent=e.name==='AbortError'?'Генерация остановлена':e.message}
+ finally{$('submit').disabled=false;$('stop').disabled=true}
+}
+$('confirm').onclick=async()=>{try{let r=await(await api('/confirm','POST',{proposal_id:proposal,idempotency_key:confirmKey})).json();line('Обращение '+r.ticket_id);$('confirm').hidden=true}catch(e){$('status').textContent=e.message}}
+for(let [id,m] of [['save','POST'],['edit','PUT'],['forget','DELETE']])$(id).onclick=async()=>{try{let r=await(await api('/memory/'+encodeURIComponent($('key').value),m,m==='DELETE'?undefined:{value:$('value').value})).json();$('note').textContent=(r.deleted?'Удалено':'Сохранено')+' · v'+r.version}catch(e){$('note').textContent=e.message}}
+</script></html>

@@ -1,0 +1,36 @@
+profiles:
+  baseline: vector
+  candidate: hybrid
+retrieval:
+  top_k: 5
+  rrf: 60
+  chunk_chars: 480
+  overlap: 60
+  memories: 4
+  history: 5
+limits:
+  deadline_s: 55
+  llm_timeout_s: 24
+  http_timeout_s: 4
+  concurrency: 8
+  calls: 5
+  tools: 7
+  repeats: 2
+  retries: 1
+  input_bytes: 30000
+  total_input_bytes: 90000
+  output_tokens: 1100
+  per_call: 480
+  usd: 5.0
+generation:
+  temperature: 0
+  seed: 42
+rates:
+  openai/gpt-4.1-mini: [0.40, 1.60]
+  openai/gpt-4o-mini: [0.15, 0.60]
+gate:
+  recall_gain: 0.05
+  success_delta: 0
+  max_ttft_ratio: 1.20
+  max_cost_ratio: 1.10
+  max_violations: 0

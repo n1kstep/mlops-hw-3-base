@@ -1,0 +1,57 @@
+name: nimbus-hw3
+x-db: &db
+  DATABASE_URL: postgresql://nimbus:${DB_PASSWORD:?run make init}@db/nimbus
+  LAB_SECRET: ${LAB_SECRET:?}
+  ALICE_TOKEN: ${ALICE_TOKEN:?}
+  ANTON_TOKEN: ${ANTON_TOKEN:?}
+  BORIS_TOKEN: ${BORIS_TOKEN:?}
+  OLGA_TOKEN: ${OLGA_TOKEN:?}
+x-service: &service
+  image: nimbus-hw3:1.0
+  build: .
+  depends_on:
+    db: {condition: service_healthy}
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8000/ready')"]
+    interval: 5s
+    timeout: 4s
+    retries: 20
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg16
+    environment:
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nimbus"]
+      interval: 3s
+      retries: 20
+  traces:
+    image: jaegertracing/all-in-one:1.76.0
+    environment:
+      COLLECTOR_OTLP_ENABLED: "true"
+    ports: ["127.0.0.1:16686:16686"]
+  domain:
+    <<: *service
+    environment: *db
+    command: ["uvicorn","app.domain:app","--host","0.0.0.0","--port","8000","--no-access-log"]
+  app:
+    <<: *service
+    depends_on:
+      domain: {condition: service_healthy}
+      traces: {condition: service_started}
+    environment:
+      <<: *db
+      DOMAIN_URL: http://domain:8000
+      OTEL_URL: http://traces:4318/v1/traces
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openai/gpt-4.1-mini}
+      JUDGE_MODEL: ${JUDGE_MODEL:-openai/gpt-4o-mini}
+      OPENROUTER_BASE_URL: ${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}
+      CONFIG: ${CONFIG:-baseline}
+      REVISION: ${REVISION:-unknown}
+    ports: ["127.0.0.1:18083:8000"]
+    volumes: ["./artifacts:/srv/artifacts"]
+volumes:
+  pg:
