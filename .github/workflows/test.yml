@@ -1,0 +1,13 @@
+name: contracts
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: make up && make seed && make health && make test && make retrieval
+      - if: always()
+        run: make down
