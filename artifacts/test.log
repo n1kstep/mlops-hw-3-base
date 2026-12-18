@@ -1,0 +1,8 @@
+docker compose exec -T app python tools/validate_data.py
+OK: 27 documents; 22 current; 4 identities; 48 scenarios.
+Fixture consistency only; application correctness and LLM quality are not evaluated.
+docker compose run --no-deps --rm -T -e OPENROUTER_API_KEY= app python -m pytest -q
+ Container nimbus-hw3-finalcheck-app-run-7cf74e5840d8 Creating
+ Container nimbus-hw3-finalcheck-app-run-7cf74e5840d8 Created
+..............................                                           [100%]
+30 passed in 13.83s

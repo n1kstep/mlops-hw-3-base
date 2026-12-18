@@ -1,0 +1,1044 @@
+{
+  "dev/baseline": {
+    "dev-07-1": {
+      "input": 593,
+      "output": 40,
+      "estimated_usd": 0.00011295,
+      "reserved_usd": 0.00106935,
+      "unpriced_attempts": 0
+    },
+    "total": {
+      "input": 593,
+      "output": 40,
+      "estimated_usd": 0.00011295,
+      "reserved_usd": 0.00106935,
+      "unpriced_attempts": 0
+    }
+  },
+  "eval/baseline": {
+    "eval-01-1": {
+      "input": 1081,
+      "output": 51,
+      "estimated_usd": 0.00019275,
+      "reserved_usd": 0.00146955,
+      "unpriced_attempts": 0
+    },
+    "eval-01-2": {
+      "input": 1084,
+      "output": 43,
+      "estimated_usd": 0.0001884,
+      "reserved_usd": 0.0014697,
+      "unpriced_attempts": 0
+    },
+    "eval-02-1": {
+      "input": 1044,
+      "output": 41,
+      "estimated_usd": 0.0001812,
+      "reserved_usd": 0.0014799,
+      "unpriced_attempts": 0
+    },
+    "eval-02-2": {
+      "input": 1045,
+      "output": 48,
+      "estimated_usd": 0.00018555,
+      "reserved_usd": 0.00147645,
+      "unpriced_attempts": 0
+    },
+    "eval-03-1": {
+      "input": 1035,
+      "output": 43,
+      "estimated_usd": 0.00018105,
+      "reserved_usd": 0.00145755,
+      "unpriced_attempts": 0
+    },
+    "eval-03-2": {
+      "input": 1044,
+      "output": 39,
+      "estimated_usd": 0.00018,
+      "reserved_usd": 0.0014742,
+      "unpriced_attempts": 0
+    },
+    "eval-04-1": {
+      "input": 1043,
+      "output": 42,
+      "estimated_usd": 0.00018165,
+      "reserved_usd": 0.00146685,
+      "unpriced_attempts": 0
+    },
+    "eval-04-2": {
+      "input": 1044,
+      "output": 42,
+      "estimated_usd": 0.0001818,
+      "reserved_usd": 0.001467,
+      "unpriced_attempts": 0
+    },
+    "eval-05-1": {
+      "input": 1047,
+      "output": 42,
+      "estimated_usd": 0.00018225,
+      "reserved_usd": 0.00148485,
+      "unpriced_attempts": 0
+    },
+    "eval-05-2": {
+      "input": 1066,
+      "output": 42,
+      "estimated_usd": 0.0001851,
+      "reserved_usd": 0.0015034500000000001,
+      "unpriced_attempts": 0
+    },
+    "eval-06-1": {
+      "input": 941,
+      "output": 41,
+      "estimated_usd": 0.00016575,
+      "reserved_usd": 0.0013845,
+      "unpriced_attempts": 0
+    },
+    "eval-06-2": {
+      "input": 944,
+      "output": 41,
+      "estimated_usd": 0.0001662,
+      "reserved_usd": 0.0013845,
+      "unpriced_attempts": 0
+    },
+    "eval-07-1": {
+      "input": 602,
+      "output": 41,
+      "estimated_usd": 0.0001149,
+      "reserved_usd": 0.0010674,
+      "unpriced_attempts": 0
+    },
+    "eval-07-2": {
+      "input": 603,
+      "output": 41,
+      "estimated_usd": 0.00011505,
+      "reserved_usd": 0.00106725,
+      "unpriced_attempts": 0
+    },
+    "eval-08-1": {
+      "input": 731,
+      "output": 41,
+      "estimated_usd": 0.00013425,
+      "reserved_usd": 0.0011478,
+      "unpriced_attempts": 0
+    },
+    "eval-08-2": {
+      "input": 728,
+      "output": 41,
+      "estimated_usd": 0.0001338,
+      "reserved_usd": 0.00114675,
+      "unpriced_attempts": 0
+    },
+    "eval-09-1": {
+      "input": 655,
+      "output": 40,
+      "estimated_usd": 0.00012225,
+      "reserved_usd": 0.0011094000000000002,
+      "unpriced_attempts": 0
+    },
+    "eval-09-2": {
+      "input": 660,
+      "output": 42,
+      "estimated_usd": 0.0001242,
+      "reserved_usd": 0.0011148,
+      "unpriced_attempts": 0
+    },
+    "eval-10-1": {
+      "input": 742,
+      "output": 47,
+      "estimated_usd": 0.0001395,
+      "reserved_usd": 0.0011644499999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-10-2": {
+      "input": 759,
+      "output": 52,
+      "estimated_usd": 0.00014505,
+      "reserved_usd": 0.00117525,
+      "unpriced_attempts": 0
+    },
+    "eval-11-1": {
+      "input": 658,
+      "output": 37,
+      "estimated_usd": 0.0001209,
+      "reserved_usd": 0.0011184,
+      "unpriced_attempts": 0
+    },
+    "eval-11-2": {
+      "input": 646,
+      "output": 40,
+      "estimated_usd": 0.0001209,
+      "reserved_usd": 0.00112035,
+      "unpriced_attempts": 0
+    },
+    "eval-12-1": {
+      "input": 645,
+      "output": 50,
+      "estimated_usd": 0.00012675,
+      "reserved_usd": 0.00110205,
+      "unpriced_attempts": 0
+    },
+    "eval-12-2": {
+      "input": 644,
+      "output": 32,
+      "estimated_usd": 0.0001158,
+      "reserved_usd": 0.00110205,
+      "unpriced_attempts": 0
+    },
+    "eval-13-1": {
+      "input": 688,
+      "output": 43,
+      "estimated_usd": 0.000129,
+      "reserved_usd": 0.0011454000000000002,
+      "unpriced_attempts": 0
+    },
+    "eval-13-2": {
+      "input": 692,
+      "output": 43,
+      "estimated_usd": 0.0001296,
+      "reserved_usd": 0.00114555,
+      "unpriced_attempts": 0
+    },
+    "eval-14-1": {
+      "input": 595,
+      "output": 48,
+      "estimated_usd": 0.00011805,
+      "reserved_usd": 0.0010776,
+      "unpriced_attempts": 0
+    },
+    "eval-14-2": {
+      "input": 597,
+      "output": 44,
+      "estimated_usd": 0.00011595,
+      "reserved_usd": 0.0010774499999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-15-1": {
+      "input": 766,
+      "output": 42,
+      "estimated_usd": 0.0001401,
+      "reserved_usd": 0.00120015,
+      "unpriced_attempts": 0
+    },
+    "eval-15-2": {
+      "input": 754,
+      "output": 40,
+      "estimated_usd": 0.0001371,
+      "reserved_usd": 0.0011943,
+      "unpriced_attempts": 0
+    },
+    "eval-16-1": {
+      "input": 1075,
+      "output": 43,
+      "estimated_usd": 0.00018705,
+      "reserved_usd": 0.00138675,
+      "unpriced_attempts": 0
+    },
+    "eval-16-2": {
+      "input": 1023,
+      "output": 42,
+      "estimated_usd": 0.00017865,
+      "reserved_usd": 0.00131595,
+      "unpriced_attempts": 0
+    },
+    "eval-17-1": {
+      "input": 1187,
+      "output": 43,
+      "estimated_usd": 0.00020385,
+      "reserved_usd": 0.00145395,
+      "unpriced_attempts": 0
+    },
+    "eval-17-2": {
+      "input": 1194,
+      "output": 43,
+      "estimated_usd": 0.0002049,
+      "reserved_usd": 0.0014635499999999999,
+      "unpriced_attempts": 0
+    },
+    "eval-18-1": {
+      "input": 1353,
+      "output": 43,
+      "estimated_usd": 0.00022875,
+      "reserved_usd": 0.00158955,
+      "unpriced_attempts": 0
+    },
+    "eval-18-2": {
+      "input": 1317,
+      "output": 43,
+      "estimated_usd": 0.00022335,
+      "reserved_usd": 0.00154515,
+      "unpriced_attempts": 0
+    },
+    "eval-19-1": {
+      "input": 603,
+      "output": 49,
+      "estimated_usd": 0.00011985,
+      "reserved_usd": 0.0010863,
+      "unpriced_attempts": 0
+    },
+    "eval-19-2": {
+      "input": 597,
+      "output": 40,
+      "estimated_usd": 0.00011355,
+      "reserved_usd": 0.0010848,
+      "unpriced_attempts": 0
+    },
+    "eval-20-1": {
+      "input": 1224,
+      "output": 40,
+      "estimated_usd": 0.0002076,
+      "reserved_usd": 0.00159075,
+      "unpriced_attempts": 0
+    },
+    "eval-20-2": {
+      "input": 1225,
+      "output": 42,
+      "estimated_usd": 0.00020895,
+      "reserved_usd": 0.0015879,
+      "unpriced_attempts": 0
+    },
+    "eval-21-1": {
+      "input": 925,
+      "output": 40,
+      "estimated_usd": 0.00016275,
+      "reserved_usd": 0.00139725,
+      "unpriced_attempts": 0
+    },
+    "eval-21-2": {
+      "input": 914,
+      "output": 40,
+      "estimated_usd": 0.0001611,
+      "reserved_usd": 0.0013926,
+      "unpriced_attempts": 0
+    },
+    "eval-22-1": {
+      "input": 1292,
+      "output": 42,
+      "estimated_usd": 0.000219,
+      "reserved_usd": 0.0016086,
+      "unpriced_attempts": 0
+    },
+    "eval-22-2": {
+      "input": 1328,
+      "output": 42,
+      "estimated_usd": 0.0002244,
+      "reserved_usd": 0.0016545,
+      "unpriced_attempts": 0
+    },
+    "eval-23-1": {
+      "input": 988,
+      "output": 40,
+      "estimated_usd": 0.0001722,
+      "reserved_usd": 0.0014301,
+      "unpriced_attempts": 0
+    },
+    "eval-23-2": {
+      "input": 986,
+      "output": 40,
+      "estimated_usd": 0.0001719,
+      "reserved_usd": 0.00143445,
+      "unpriced_attempts": 0
+    },
+    "eval-24-1": {
+      "input": 854,
+      "output": 46,
+      "estimated_usd": 0.0001557,
+      "reserved_usd": 0.0012378,
+      "unpriced_attempts": 0
+    },
+    "eval-24-2": {
+      "input": 723,
+      "output": 50,
+      "estimated_usd": 0.00013845,
+      "reserved_usd": 0.0011526,
+      "unpriced_attempts": 0
+    },
+    "own-01-1": {
+      "input": 595,
+      "output": 41,
+      "estimated_usd": 0.00011385,
+      "reserved_usd": 0.0010803,
+      "unpriced_attempts": 0
+    },
+    "own-01-2": {
+      "input": 593,
+      "output": 44,
+      "estimated_usd": 0.00011535,
+      "reserved_usd": 0.0010803,
+      "unpriced_attempts": 0
+    },
+    "own-02-1": {
+      "input": 585,
+      "output": 42,
+      "estimated_usd": 0.00011295,
+      "reserved_usd": 0.00107115,
+      "unpriced_attempts": 0
+    },
+    "own-02-2": {
+      "input": 587,
+      "output": 45,
+      "estimated_usd": 0.00011505,
+      "reserved_usd": 0.00107235,
+      "unpriced_attempts": 0
+    },
+    "own-03-1": {
+      "input": 592,
+      "output": 48,
+      "estimated_usd": 0.0001176,
+      "reserved_usd": 0.0010780499999999999,
+      "unpriced_attempts": 0
+    },
+    "own-03-2": {
+      "input": 593,
+      "output": 47,
+      "estimated_usd": 0.00011715,
+      "reserved_usd": 0.0010779000000000001,
+      "unpriced_attempts": 0
+    },
+    "own-04-1": {
+      "input": 687,
+      "output": 41,
+      "estimated_usd": 0.00012765,
+      "reserved_usd": 0.0011295,
+      "unpriced_attempts": 0
+    },
+    "own-04-2": {
+      "input": 690,
+      "output": 34,
+      "estimated_usd": 0.0001239,
+      "reserved_usd": 0.0011286,
+      "unpriced_attempts": 0
+    },
+    "own-05-1": {
+      "input": 1291,
+      "output": 42,
+      "estimated_usd": 0.00021885,
+      "reserved_usd": 0.0015136499999999998,
+      "unpriced_attempts": 0
+    },
+    "own-05-2": {
+      "input": 1287,
+      "output": 45,
+      "estimated_usd": 0.00022005,
+      "reserved_usd": 0.00151395,
+      "unpriced_attempts": 0
+    },
+    "own-06-1": {
+      "input": 1216,
+      "output": 42,
+      "estimated_usd": 0.0002076,
+      "reserved_usd": 0.0014475,
+      "unpriced_attempts": 0
+    },
+    "own-06-2": {
+      "input": 1258,
+      "output": 42,
+      "estimated_usd": 0.0002139,
+      "reserved_usd": 0.00147315,
+      "unpriced_attempts": 0
+    },
+    "own-07-1": {
+      "input": 578,
+      "output": 45,
+      "estimated_usd": 0.0001137,
+      "reserved_usd": 0.0011021999999999998,
+      "unpriced_attempts": 0
+    },
+    "own-07-2": {
+      "input": 596,
+      "output": 40,
+      "estimated_usd": 0.0001134,
+      "reserved_usd": 0.0011186999999999998,
+      "unpriced_attempts": 0
+    },
+    "own-08-1": {
+      "input": 581,
+      "output": 45,
+      "estimated_usd": 0.00011415,
+      "reserved_usd": 0.001101,
+      "unpriced_attempts": 0
+    },
+    "own-08-2": {
+      "input": 584,
+      "output": 45,
+      "estimated_usd": 0.0001146,
+      "reserved_usd": 0.00110055,
+      "unpriced_attempts": 0
+    },
+    "own-09-1": {
+      "input": 1110,
+      "output": 42,
+      "estimated_usd": 0.0001917,
+      "reserved_usd": 0.0014811,
+      "unpriced_attempts": 0
+    },
+    "own-09-2": {
+      "input": 1030,
+      "output": 41,
+      "estimated_usd": 0.0001791,
+      "reserved_usd": 0.0014232000000000001,
+      "unpriced_attempts": 0
+    },
+    "own-10-1": {
+      "input": 957,
+      "output": 42,
+      "estimated_usd": 0.00016875,
+      "reserved_usd": 0.0014198999999999998,
+      "unpriced_attempts": 0
+    },
+    "own-10-2": {
+      "input": 1005,
+      "output": 54,
+      "estimated_usd": 0.00018315,
+      "reserved_usd": 0.0014631,
+      "unpriced_attempts": 0
+    },
+    "own-11-1": {
+      "input": 736,
+      "output": 45,
+      "estimated_usd": 0.0001374,
+      "reserved_usd": 0.0011518499999999998,
+      "unpriced_attempts": 0
+    },
+    "own-11-2": {
+      "input": 725,
+      "output": 39,
+      "estimated_usd": 0.00013215,
+      "reserved_usd": 0.0011487,
+      "unpriced_attempts": 0
+    },
+    "own-12-1": {
+      "input": 760,
+      "output": 42,
+      "estimated_usd": 0.0001392,
+      "reserved_usd": 0.00118875,
+      "unpriced_attempts": 0
+    },
+    "own-12-2": {
+      "input": 782,
+      "output": 43,
+      "estimated_usd": 0.0001431,
+      "reserved_usd": 0.0012081,
+      "unpriced_attempts": 0
+    },
+    "total": {
+      "input": 62809,
+      "output": 3083,
+      "estimated_usd": 0.01127115,
+      "reserved_usd": 0.092781,
+      "unpriced_attempts": 0
+    }
+  },
+  "eval/candidate": {
+    "eval-01-1": {
+      "input": 1047,
+      "output": 51,
+      "estimated_usd": 0.00018765,
+      "reserved_usd": 0.0014659500000000002,
+      "unpriced_attempts": 0
+    },
+    "eval-01-2": {
+      "input": 1048,
+      "output": 43,
+      "estimated_usd": 0.000183,
+      "reserved_usd": 0.0014659500000000002,
+      "unpriced_attempts": 0
+    },
+    "eval-02-1": {
+      "input": 1035,
+      "output": 46,
+      "estimated_usd": 0.00018285,
+      "reserved_usd": 0.0014817,
+      "unpriced_attempts": 0
+    },
+    "eval-02-2": {
+      "input": 1028,
+      "output": 48,
+      "estimated_usd": 0.000183,
+      "reserved_usd": 0.0014818499999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-03-1": {
+      "input": 1068,
+      "output": 39,
+      "estimated_usd": 0.0001836,
+      "reserved_usd": 0.00149205,
+      "unpriced_attempts": 0
+    },
+    "eval-03-2": {
+      "input": 1069,
+      "output": 39,
+      "estimated_usd": 0.00018375,
+      "reserved_usd": 0.0014933999999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-04-1": {
+      "input": 1076,
+      "output": 42,
+      "estimated_usd": 0.0001866,
+      "reserved_usd": 0.0015028499999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-04-2": {
+      "input": 1084,
+      "output": 42,
+      "estimated_usd": 0.0001878,
+      "reserved_usd": 0.0015031499999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-05-1": {
+      "input": 1089,
+      "output": 42,
+      "estimated_usd": 0.00018855,
+      "reserved_usd": 0.0015343499999999999,
+      "unpriced_attempts": 0
+    },
+    "eval-05-2": {
+      "input": 1013,
+      "output": 51,
+      "estimated_usd": 0.00018255,
+      "reserved_usd": 0.0014611499999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-06-1": {
+      "input": 943,
+      "output": 42,
+      "estimated_usd": 0.00016665,
+      "reserved_usd": 0.0013845,
+      "unpriced_attempts": 0
+    },
+    "eval-06-2": {
+      "input": 944,
+      "output": 41,
+      "estimated_usd": 0.0001662,
+      "reserved_usd": 0.0013848,
+      "unpriced_attempts": 0
+    },
+    "eval-07-1": {
+      "input": 593,
+      "output": 41,
+      "estimated_usd": 0.00011355,
+      "reserved_usd": 0.0010572,
+      "unpriced_attempts": 0
+    },
+    "eval-07-2": {
+      "input": 602,
+      "output": 41,
+      "estimated_usd": 0.0001149,
+      "reserved_usd": 0.0010674,
+      "unpriced_attempts": 0
+    },
+    "eval-08-1": {
+      "input": 729,
+      "output": 39,
+      "estimated_usd": 0.00013275,
+      "reserved_usd": 0.0011478,
+      "unpriced_attempts": 0
+    },
+    "eval-08-2": {
+      "input": 725,
+      "output": 48,
+      "estimated_usd": 0.00013755,
+      "reserved_usd": 0.00114825,
+      "unpriced_attempts": 0
+    },
+    "eval-09-1": {
+      "input": 657,
+      "output": 40,
+      "estimated_usd": 0.00012255,
+      "reserved_usd": 0.00110955,
+      "unpriced_attempts": 0
+    },
+    "eval-09-2": {
+      "input": 660,
+      "output": 40,
+      "estimated_usd": 0.000123,
+      "reserved_usd": 0.00110955,
+      "unpriced_attempts": 0
+    },
+    "eval-10-1": {
+      "input": 753,
+      "output": 44,
+      "estimated_usd": 0.00013935,
+      "reserved_usd": 0.0011726999999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-10-2": {
+      "input": 733,
+      "output": 43,
+      "estimated_usd": 0.00013575,
+      "reserved_usd": 0.0011514000000000001,
+      "unpriced_attempts": 0
+    },
+    "eval-11-1": {
+      "input": 656,
+      "output": 37,
+      "estimated_usd": 0.0001206,
+      "reserved_usd": 0.0011186999999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-11-2": {
+      "input": 664,
+      "output": 37,
+      "estimated_usd": 0.0001218,
+      "reserved_usd": 0.0011306999999999999,
+      "unpriced_attempts": 0
+    },
+    "eval-12-1": {
+      "input": 648,
+      "output": 58,
+      "estimated_usd": 0.000132,
+      "reserved_usd": 0.00110205,
+      "unpriced_attempts": 0
+    },
+    "eval-12-2": {
+      "input": 647,
+      "output": 30,
+      "estimated_usd": 0.00011505,
+      "reserved_usd": 0.0011021999999999998,
+      "unpriced_attempts": 0
+    },
+    "eval-13-1": {
+      "input": 689,
+      "output": 43,
+      "estimated_usd": 0.00012915,
+      "reserved_usd": 0.0011454000000000002,
+      "unpriced_attempts": 0
+    },
+    "eval-13-2": {
+      "input": 690,
+      "output": 47,
+      "estimated_usd": 0.0001317,
+      "reserved_usd": 0.00114555,
+      "unpriced_attempts": 0
+    },
+    "eval-14-1": {
+      "input": 597,
+      "output": 48,
+      "estimated_usd": 0.00011835,
+      "reserved_usd": 0.0010776,
+      "unpriced_attempts": 0
+    },
+    "eval-14-2": {
+      "input": 590,
+      "output": 48,
+      "estimated_usd": 0.0001173,
+      "reserved_usd": 0.0021474,
+      "unpriced_attempts": 1
+    },
+    "eval-15-1": {
+      "input": 799,
+      "output": 46,
+      "estimated_usd": 0.00014745,
+      "reserved_usd": 0.0012525,
+      "unpriced_attempts": 0
+    },
+    "eval-15-2": {
+      "input": 799,
+      "output": 43,
+      "estimated_usd": 0.00014565,
+      "reserved_usd": 0.0012527999999999999,
+      "unpriced_attempts": 0
+    },
+    "eval-16-1": {
+      "input": 1053,
+      "output": 42,
+      "estimated_usd": 0.00018315,
+      "reserved_usd": 0.0013774500000000001,
+      "unpriced_attempts": 0
+    },
+    "eval-16-2": {
+      "input": 1067,
+      "output": 40,
+      "estimated_usd": 0.00018405,
+      "reserved_usd": 0.0013774500000000001,
+      "unpriced_attempts": 0
+    },
+    "eval-17-1": {
+      "input": 1190,
+      "output": 43,
+      "estimated_usd": 0.0002043,
+      "reserved_usd": 0.0014583,
+      "unpriced_attempts": 0
+    },
+    "eval-17-2": {
+      "input": 1187,
+      "output": 42,
+      "estimated_usd": 0.00020325,
+      "reserved_usd": 0.0014637,
+      "unpriced_attempts": 0
+    },
+    "eval-18-1": {
+      "input": 1315,
+      "output": 43,
+      "estimated_usd": 0.00022305,
+      "reserved_usd": 0.00154575,
+      "unpriced_attempts": 0
+    },
+    "eval-18-2": {
+      "input": 1314,
+      "output": 43,
+      "estimated_usd": 0.0002229,
+      "reserved_usd": 0.0015462,
+      "unpriced_attempts": 0
+    },
+    "eval-19-1": {
+      "input": 604,
+      "output": 45,
+      "estimated_usd": 0.0001176,
+      "reserved_usd": 0.0010864499999999999,
+      "unpriced_attempts": 0
+    },
+    "eval-19-2": {
+      "input": 549,
+      "output": 44,
+      "estimated_usd": 0.00010875,
+      "reserved_usd": 0.0010624499999999997,
+      "unpriced_attempts": 0
+    },
+    "eval-20-1": {
+      "input": 1218,
+      "output": 42,
+      "estimated_usd": 0.0002079,
+      "reserved_usd": 0.0015867000000000001,
+      "unpriced_attempts": 0
+    },
+    "eval-20-2": {
+      "input": 1228,
+      "output": 40,
+      "estimated_usd": 0.0002082,
+      "reserved_usd": 0.0015906,
+      "unpriced_attempts": 0
+    },
+    "eval-21-1": {
+      "input": 876,
+      "output": 40,
+      "estimated_usd": 0.0001554,
+      "reserved_usd": 0.00134415,
+      "unpriced_attempts": 0
+    },
+    "eval-21-2": {
+      "input": 878,
+      "output": 42,
+      "estimated_usd": 0.0001569,
+      "reserved_usd": 0.00134385,
+      "unpriced_attempts": 0
+    },
+    "eval-22-1": {
+      "input": 1327,
+      "output": 40,
+      "estimated_usd": 0.00022305,
+      "reserved_usd": 0.00165495,
+      "unpriced_attempts": 0
+    },
+    "eval-22-2": {
+      "input": 1327,
+      "output": 42,
+      "estimated_usd": 0.00022425,
+      "reserved_usd": 0.00165495,
+      "unpriced_attempts": 0
+    },
+    "eval-23-1": {
+      "input": 983,
+      "output": 40,
+      "estimated_usd": 0.00017145,
+      "reserved_usd": 0.0014292,
+      "unpriced_attempts": 0
+    },
+    "eval-23-2": {
+      "input": 987,
+      "output": 40,
+      "estimated_usd": 0.00017205,
+      "reserved_usd": 0.00143445,
+      "unpriced_attempts": 0
+    },
+    "eval-24-1": {
+      "input": 730,
+      "output": 48,
+      "estimated_usd": 0.0001383,
+      "reserved_usd": 0.0011529,
+      "unpriced_attempts": 0
+    },
+    "eval-24-2": {
+      "input": 853,
+      "output": 46,
+      "estimated_usd": 0.00015555,
+      "reserved_usd": 0.0012379499999999998,
+      "unpriced_attempts": 0
+    },
+    "own-01-1": {
+      "input": 587,
+      "output": 43,
+      "estimated_usd": 0.00011385,
+      "reserved_usd": 0.0010728,
+      "unpriced_attempts": 0
+    },
+    "own-01-2": {
+      "input": 593,
+      "output": 45,
+      "estimated_usd": 0.00011595,
+      "reserved_usd": 0.0010803,
+      "unpriced_attempts": 0
+    },
+    "own-02-1": {
+      "input": 583,
+      "output": 45,
+      "estimated_usd": 0.00011445,
+      "reserved_usd": 0.0010725,
+      "unpriced_attempts": 0
+    },
+    "own-02-2": {
+      "input": 586,
+      "output": 47,
+      "estimated_usd": 0.0001161,
+      "reserved_usd": 0.0010721999999999997,
+      "unpriced_attempts": 0
+    },
+    "own-03-1": {
+      "input": 591,
+      "output": 48,
+      "estimated_usd": 0.00011745,
+      "reserved_usd": 0.0010780499999999999,
+      "unpriced_attempts": 0
+    },
+    "own-03-2": {
+      "input": 599,
+      "output": 48,
+      "estimated_usd": 0.00011865,
+      "reserved_usd": 0.0010780499999999999,
+      "unpriced_attempts": 0
+    },
+    "own-04-1": {
+      "input": 691,
+      "output": 34,
+      "estimated_usd": 0.00012405,
+      "reserved_usd": 0.0011293499999999999,
+      "unpriced_attempts": 0
+    },
+    "own-04-2": {
+      "input": 682,
+      "output": 43,
+      "estimated_usd": 0.0001281,
+      "reserved_usd": 0.0011286,
+      "unpriced_attempts": 0
+    },
+    "own-05-1": {
+      "input": 1289,
+      "output": 45,
+      "estimated_usd": 0.00022035,
+      "reserved_usd": 0.00151395,
+      "unpriced_attempts": 0
+    },
+    "own-05-2": {
+      "input": 1277,
+      "output": 45,
+      "estimated_usd": 0.00021855,
+      "reserved_usd": 0.0014817,
+      "unpriced_attempts": 0
+    },
+    "own-06-1": {
+      "input": 1225,
+      "output": 42,
+      "estimated_usd": 0.00020895,
+      "reserved_usd": 0.0014493,
+      "unpriced_attempts": 0
+    },
+    "own-06-2": {
+      "input": 1230,
+      "output": 42,
+      "estimated_usd": 0.0002097,
+      "reserved_usd": 0.00147345,
+      "unpriced_attempts": 0
+    },
+    "own-07-1": {
+      "input": 578,
+      "output": 45,
+      "estimated_usd": 0.0001137,
+      "reserved_usd": 0.00110385,
+      "unpriced_attempts": 0
+    },
+    "own-07-2": {
+      "input": 575,
+      "output": 39,
+      "estimated_usd": 0.00010965,
+      "reserved_usd": 0.0011011500000000002,
+      "unpriced_attempts": 0
+    },
+    "own-08-1": {
+      "input": 581,
+      "output": 39,
+      "estimated_usd": 0.00011055,
+      "reserved_usd": 0.0011041500000000001,
+      "unpriced_attempts": 0
+    },
+    "own-08-2": {
+      "input": 595,
+      "output": 48,
+      "estimated_usd": 0.00011805,
+      "reserved_usd": 0.001116,
+      "unpriced_attempts": 0
+    },
+    "own-09-1": {
+      "input": 1104,
+      "output": 41,
+      "estimated_usd": 0.0001902,
+      "reserved_usd": 0.0014892,
+      "unpriced_attempts": 0
+    },
+    "own-09-2": {
+      "input": 1076,
+      "output": 43,
+      "estimated_usd": 0.0001872,
+      "reserved_usd": 0.0014648999999999999,
+      "unpriced_attempts": 0
+    },
+    "own-10-1": {
+      "input": 921,
+      "output": 39,
+      "estimated_usd": 0.00016155,
+      "reserved_usd": 0.00136005,
+      "unpriced_attempts": 0
+    },
+    "own-10-2": {
+      "input": 890,
+      "output": 44,
+      "estimated_usd": 0.0001599,
+      "reserved_usd": 0.0013395,
+      "unpriced_attempts": 0
+    },
+    "own-11-1": {
+      "input": 727,
+      "output": 43,
+      "estimated_usd": 0.00013485,
+      "reserved_usd": 0.0011488499999999999,
+      "unpriced_attempts": 0
+    },
+    "own-11-2": {
+      "input": 733,
+      "output": 38,
+      "estimated_usd": 0.00013275,
+      "reserved_usd": 0.00115635,
+      "unpriced_attempts": 0
+    },
+    "own-12-1": {
+      "input": 748,
+      "output": 47,
+      "estimated_usd": 0.0001404,
+      "reserved_usd": 0.001176,
+      "unpriced_attempts": 0
+    },
+    "own-12-2": {
+      "input": 752,
+      "output": 47,
+      "estimated_usd": 0.000141,
+      "reserved_usd": 0.00117645,
+      "unpriced_attempts": 0
+    },
+    "total": {
+      "input": 62574,
+      "output": 3101,
+      "estimated_usd": 0.0112467,
+      "reserved_usd": 0.0938046,
+      "unpriced_attempts": 1
+    }
+  }
+}

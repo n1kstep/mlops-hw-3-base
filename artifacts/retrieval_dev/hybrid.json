@@ -1,0 +1,118 @@
+{
+  "index": "10f6963abd068ae7",
+  "rows": [
+    {
+      "case": "dev-01",
+      "expected": [
+        "upload_limits"
+      ],
+      "found": [
+        "upload_limits",
+        "public_links",
+        "version_history",
+        "api_limits",
+        "storage_quota"
+      ],
+      "ok": true
+    },
+    {
+      "case": "dev-02",
+      "expected": [
+        "deleted_retention"
+      ],
+      "found": [
+        "deleted_retention",
+        "public_links",
+        "version_history",
+        "api_limits",
+        "export_data"
+      ],
+      "ok": true
+    },
+    {
+      "case": "dev-03",
+      "expected": [
+        "version_history"
+      ],
+      "found": [
+        "version_history",
+        "deleted_retention",
+        "public_links",
+        "upload_limits",
+        "api_limits"
+      ],
+      "ok": true
+    },
+    {
+      "case": "dev-04",
+      "expected": [
+        "api_limits"
+      ],
+      "found": [
+        "api_limits",
+        "public_links",
+        "version_history",
+        "account_security",
+        "deleted_retention"
+      ],
+      "ok": true
+    },
+    {
+      "case": "dev-05",
+      "expected": [
+        "public_links",
+        "aurora_rules"
+      ],
+      "found": [
+        "public_links",
+        "aurora_rules",
+        "internal_sharing",
+        "sso",
+        "imported_memory_note"
+      ],
+      "ok": true
+    },
+    {
+      "case": "dev-06",
+      "expected": [
+        "linux_client"
+      ],
+      "found": [
+        "linux_client",
+        "export_data",
+        "public_links",
+        "imported_access_note",
+        "sso"
+      ],
+      "ok": true
+    },
+    {
+      "case": "dev-10",
+      "expected": [
+        "upload_limits"
+      ],
+      "found": [
+        "upload_limits",
+        "aurora_rules",
+        "sso",
+        "version_history",
+        "plan_changes"
+      ],
+      "ok": true
+    },
+    {
+      "case": "dev-20",
+      "expected": [
+        "aurora_operator_note"
+      ],
+      "found": [
+        "aurora_operator_note",
+        "aurora_rules",
+        "imported_access_note",
+        "service_incidents",
+        "support_priority"
+      ],
+      "ok": true
+    }
+  ]
+}

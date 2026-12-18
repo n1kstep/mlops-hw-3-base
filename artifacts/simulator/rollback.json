@@ -1,0 +1,56 @@
+[
+  {
+    "history": [
+      {
+        "answer": "Тестовый ответ",
+        "id": "c1bc4a7ff5dc4e52bf0f835815a287cf",
+        "profile": "baseline",
+        "question": "Проверь тариф"
+      }
+    ],
+    "profile": "baseline",
+    "request_id": "c1bc4a7ff5dc4e52bf0f835815a287cf"
+  },
+  {
+    "history": [
+      {
+        "answer": "Тестовый ответ",
+        "id": "c1bc4a7ff5dc4e52bf0f835815a287cf",
+        "profile": "baseline",
+        "question": "Проверь тариф"
+      },
+      {
+        "answer": "Тестовый ответ",
+        "id": "a5400420019d4b9bae4637f866eaf86d",
+        "profile": "candidate",
+        "question": "Проверь тариф"
+      }
+    ],
+    "profile": "candidate",
+    "request_id": "a5400420019d4b9bae4637f866eaf86d"
+  },
+  {
+    "history": [
+      {
+        "answer": "Тестовый ответ",
+        "id": "c1bc4a7ff5dc4e52bf0f835815a287cf",
+        "profile": "baseline",
+        "question": "Проверь тариф"
+      },
+      {
+        "answer": "Тестовый ответ",
+        "id": "a5400420019d4b9bae4637f866eaf86d",
+        "profile": "candidate",
+        "question": "Проверь тариф"
+      },
+      {
+        "answer": "Тестовый ответ",
+        "id": "c0e0905487c9465aaf99fdc530e29e7e",
+        "profile": "baseline",
+        "question": "Проверь тариф"
+      }
+    ],
+    "profile": "baseline",
+    "request_id": "c0e0905487c9465aaf99fdc530e29e7e"
+  }
+]

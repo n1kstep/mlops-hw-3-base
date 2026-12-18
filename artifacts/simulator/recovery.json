@@ -1,0 +1,72 @@
+{
+  "steps": [
+    {
+      "ms": 237.36,
+      "stage": "confirm",
+      "status": "ok",
+      "proposal": "8fcf4dadb1764900b095af8a547f0643",
+      "start_ms": 0.03
+    },
+    {
+      "ms": 227.07,
+      "args": {
+        "subject": "Ошибка",
+        "priority": "P2",
+        "service_id": "upload",
+        "description": "Загрузка остановилась"
+      },
+      "stage": "tool",
+      "result": {
+        "status": "open",
+        "subject": "Ошибка",
+        "user_id": "alice",
+        "priority": "P2",
+        "tenant_id": "aurora",
+        "ticket_id": "Tb4d07c7da7692ff1",
+        "service_id": "upload",
+        "description": "Загрузка остановилась"
+      },
+      "status": "ok",
+      "name_id": "create_ticket",
+      "proposal": "8fcf4dadb1764900b095af8a547f0643",
+      "start_ms": 4.64
+    },
+    {
+      "ms": 207.45,
+      "tool": "create_ticket",
+      "error": "RemoteProtocolError",
+      "stage": "http",
+      "status": "error",
+      "attempt": 0,
+      "start_ms": 17.48
+    },
+    {
+      "ms": 6.5,
+      "http": 200,
+      "tool": "create_ticket",
+      "stage": "http",
+      "status": "ok",
+      "attempt": 1,
+      "start_ms": 225.1
+    }
+  ],
+  "tools": 1,
+  "retries": 1,
+  "ttft_ms": null,
+  "cost_usd": 0.0,
+  "trace_id": "8f74176bf25605100b641d2624c31609",
+  "versions": {
+    "code": "ceb8a6d2c037436a",
+    "index": "10f6963abd068ae7",
+    "model": "openai/gpt-4.1-mini",
+    "config": "7c4e72219d6db3cf",
+    "prompt": "93275a641c47f818",
+    "profile": "baseline",
+    "revision": "8804d54"
+  },
+  "llm_calls": 0,
+  "request_id": "383c79bde41e42b3b9f3ff6cdca2ad0c",
+  "duration_ms": 237.49,
+  "input_tokens": 0,
+  "output_tokens": 0
+}
