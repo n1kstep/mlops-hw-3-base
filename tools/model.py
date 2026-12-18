@@ -4,10 +4,12 @@ from pathlib import Path
 from urllib.request import urlopen
 
 REV = "761b726dd34fb83930e26aab4e9ac3899aa1fa78"
-FILES = {
-    "onnx/model_quantized.onnx": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
-    "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
-}
+MANIFEST = Path(__file__).with_suffix(".sha256")
+FILES = {}
+for line in MANIFEST.read_text().splitlines():
+    checksum, filename = line.split()
+    FILES[filename] = checksum
+
 if __name__ == "__main__":
     Path(".cache").mkdir(exist_ok=True)
     for name, digest in FILES.items():

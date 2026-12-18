@@ -5,7 +5,7 @@ WORKDIR /srv
 ENV PATH="/srv/.venv/bin:$PATH" PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-install-project --no-dev
-COPY tools/model.py tools/model.py
+COPY tools/model.py tools/model.sha256 tools/
 RUN python tools/model.py
 COPY . .
 CMD ["uvicorn","app.api:app","--host","0.0.0.0","--port","8000","--no-access-log"]

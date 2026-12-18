@@ -39,7 +39,10 @@ def digest(s):
 
 
 INDEX = digest(
-    Path("data/knowledge.jsonl").read_text() + dump(SEARCH) + Path("tools/model.py").read_text()
+    Path("data/knowledge.jsonl").read_text()
+    + dump(SEARCH)
+    + Path("tools/model.py").read_text()
+    + Path("tools/model.sha256").read_text()
 )
 VERSION = dict(
     revision=os.getenv("REVISION", "unknown"),
