@@ -1114,9 +1114,17 @@
     }
   },
   "manual": {
-    "differences": [],
-    "n": 0
+    "differences": [
+      "baseline/eval-02/1",
+      "baseline/eval-05/1",
+      "baseline/eval-11/1",
+      "candidate/eval-04/1",
+      "candidate/eval-05/1",
+      "candidate/eval-13/1",
+      "candidate/eval-10/1"
+    ],
+    "n": 12
   },
-  "release": "blocked",
+  "release": "baseline",
   "selected": "baseline"
 }
